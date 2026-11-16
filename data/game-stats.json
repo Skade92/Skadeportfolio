@@ -1,372 +1,372 @@
 {
-  "generatedAt": "2026-11-09T15:11:24.667Z",
+  "generatedAt": "2026-11-16T14:48:23.695Z",
   "stats": {
     "14236123211": {
-      "visits": 120291593,
-      "playing": 395,
+      "visits": 120440093,
+      "playing": 236,
       "created": "2023-07-29T11:45:15.32Z",
-      "upVotes": 149905,
-      "downVotes": 15337
+      "upVotes": 149943,
+      "downVotes": 15346
     },
     "109509029034984": {
-      "visits": 117893203,
-      "playing": 1330,
+      "visits": 118878270,
+      "playing": 1776,
       "created": "2026-04-22T00:01:30.605Z",
-      "upVotes": 410932,
-      "downVotes": 4907
+      "upVotes": 412021,
+      "downVotes": 4936
     },
     "96947338677734": {
-      "visits": 128310223,
-      "playing": 25,
+      "visits": 128386844,
+      "playing": 33,
       "created": "2026-05-05T16:19:58.559Z",
-      "upVotes": 106098,
-      "downVotes": 8419
+      "upVotes": 106145,
+      "downVotes": 8423
     },
     "123318668892923": {
-      "visits": 21128099,
-      "playing": 24,
+      "visits": 21154837,
+      "playing": 31,
       "created": "2025-02-04T22:10:31.143Z",
-      "upVotes": 130118,
-      "downVotes": 3910
+      "upVotes": 130160,
+      "downVotes": 3917
     },
     "74511210941284": {
-      "visits": 186405890,
-      "playing": 684,
+      "visits": 187167687,
+      "playing": 490,
       "created": "2026-06-26T11:57:30.71Z",
-      "upVotes": 245092,
-      "downVotes": 19727
+      "upVotes": 245260,
+      "downVotes": 19786
     },
     "125700405216363": {
-      "visits": 32199638,
-      "playing": 35,
+      "visits": 32255192,
+      "playing": 46,
       "created": "2026-04-07T15:30:19.951Z",
-      "upVotes": 68525,
-      "downVotes": 7294
+      "upVotes": 68553,
+      "downVotes": 7308
     },
     "138161219313147": {
-      "visits": 21892338,
-      "playing": 63,
+      "visits": 21925122,
+      "playing": 47,
       "created": "2026-03-04T13:10:28.657Z",
-      "upVotes": 262366,
-      "downVotes": 6169
+      "upVotes": 262599,
+      "downVotes": 6181
     },
     "121217335069513": {
-      "visits": 14408497,
-      "playing": 21,
+      "visits": 14450429,
+      "playing": 23,
       "created": "2026-05-19T00:53:41.939Z",
-      "upVotes": 29345,
-      "downVotes": 3237
+      "upVotes": 29376,
+      "downVotes": 3248
     },
     "101237818732976": {
-      "visits": 67300805,
-      "playing": 31,
+      "visits": 67331537,
+      "playing": 29,
       "created": "2024-08-20T08:49:22.757Z",
-      "upVotes": 82565,
+      "upVotes": 82581,
       "downVotes": 1837
     },
     "82338394608938": {
-      "visits": 17906994,
-      "playing": 31,
+      "visits": 17956142,
+      "playing": 30,
       "created": "2026-02-03T11:18:16.333Z",
-      "upVotes": 53118,
-      "downVotes": 3289
+      "upVotes": 53155,
+      "downVotes": 3295
     },
     "136723874788185": {
-      "visits": 27571744,
-      "playing": 11,
+      "visits": 27577323,
+      "playing": 2,
       "created": "2025-10-17T12:25:34.977Z",
-      "upVotes": 226279,
-      "downVotes": 10163
+      "upVotes": 226297,
+      "downVotes": 10165
     },
     "131372854229024": {
-      "visits": 10408743,
-      "playing": 14,
+      "visits": 10424442,
+      "playing": 21,
       "created": "2026-01-30T13:22:24.397Z",
-      "upVotes": 94514,
-      "downVotes": 1945
+      "upVotes": 94545,
+      "downVotes": 1948
     },
     "18767261433": {
-      "visits": 42486555,
-      "playing": 2,
+      "visits": 42496005,
+      "playing": 5,
       "created": "2024-08-02T15:09:38.35Z",
-      "upVotes": 57546,
+      "upVotes": 57550,
       "downVotes": 1341
     },
     "111996161342573": {
-      "visits": 5879608,
-      "playing": 12,
+      "visits": 5899420,
+      "playing": 15,
       "created": "2026-05-19T03:08:35.544Z",
-      "upVotes": 16158,
-      "downVotes": 670
+      "upVotes": 16167,
+      "downVotes": 672
     },
     "104362292485763": {
-      "visits": 16491655,
-      "playing": 37,
+      "visits": 16526142,
+      "playing": 26,
       "created": "2026-06-13T14:19:15.548Z",
-      "upVotes": 6773,
-      "downVotes": 2680
+      "upVotes": 6788,
+      "downVotes": 2687
     },
     "108994823281421": {
-      "visits": 14796288,
-      "playing": 26,
+      "visits": 14854116,
+      "playing": 30,
       "created": "2024-10-10T15:29:20.727Z",
-      "upVotes": 6651,
-      "downVotes": 1640
+      "upVotes": 6669,
+      "downVotes": 1655
     },
     "114710767911422": {
-      "visits": 3143724,
+      "visits": 3144990,
       "playing": 2,
       "created": "2026-05-05T21:15:59.246Z",
       "upVotes": 2632,
       "downVotes": 457
     },
     "76250497213806": {
-      "visits": 4244153,
-      "playing": 5,
+      "visits": 4246869,
+      "playing": 0,
       "created": "2026-01-06T13:07:22.487Z",
-      "upVotes": 23287,
-      "downVotes": 1125
+      "upVotes": 23286,
+      "downVotes": 1126
     },
     "108264999407756": {
-      "visits": 14151064,
-      "playing": 7,
+      "visits": 14155306,
+      "playing": 1,
       "created": "2025-04-27T14:59:40.363Z",
-      "upVotes": 47046,
+      "upVotes": 47050,
       "downVotes": 1186
     },
     "110100139915012": {
-      "visits": 6951883,
-      "playing": 10,
+      "visits": 6974841,
+      "playing": 3,
       "created": "2026-03-14T01:59:46.99Z",
-      "upVotes": 19684,
-      "downVotes": 1430
+      "upVotes": 19724,
+      "downVotes": 1438
     },
     "92566878532403": {
-      "visits": 2845058,
-      "playing": 1,
+      "visits": 2847560,
+      "playing": 0,
       "created": "2026-05-31T12:25:03.036Z",
-      "upVotes": 11324,
-      "downVotes": 954
+      "upVotes": 11326,
+      "downVotes": 956
     },
     "82293894595394": {
-      "visits": 12631272,
-      "playing": 8,
+      "visits": 12636227,
+      "playing": 4,
       "created": "2025-05-23T17:07:58.767Z",
-      "upVotes": 52524,
-      "downVotes": 1390
+      "upVotes": 52526,
+      "downVotes": 1391
     },
     "84512763896655": {
-      "visits": 7132559,
-      "playing": 2,
+      "visits": 7134635,
+      "playing": 6,
       "created": "2025-10-26T15:21:06.37Z",
-      "upVotes": 39082,
-      "downVotes": 1497
+      "upVotes": 39085,
+      "downVotes": 1498
     },
     "135707546762730": {
-      "visits": 4078244,
-      "playing": 1,
+      "visits": 4079441,
+      "playing": 3,
       "created": "2026-01-28T09:09:53.883Z",
-      "upVotes": 49234,
-      "downVotes": 1446
+      "upVotes": 49233,
+      "downVotes": 1447
     },
     "15234998219": {
-      "visits": 9449540,
+      "visits": 9449585,
       "playing": 0,
       "created": "2023-11-01T15:32:58.273Z",
       "upVotes": 18492,
       "downVotes": 2265
     },
     "93988914186794": {
-      "visits": 11159415,
+      "visits": 11159459,
       "playing": 0,
       "created": "2025-04-26T08:53:26.473Z",
       "upVotes": 33193,
       "downVotes": 889
     },
     "124942503684833": {
-      "visits": 1552731,
+      "visits": 1553005,
       "playing": 0,
       "created": "2025-08-01T09:03:59.897Z",
-      "upVotes": 4908,
+      "upVotes": 4909,
       "downVotes": 169
     },
     "74176548556660": {
-      "visits": 4915758,
-      "playing": 5,
+      "visits": 4921361,
+      "playing": 4,
       "created": "2025-07-20T11:13:49.58Z",
-      "upVotes": 35426,
+      "upVotes": 35434,
       "downVotes": 827
     },
     "106656026556805": {
-      "visits": 1224808,
+      "visits": 1225567,
       "playing": 0,
       "created": "2026-06-02T17:01:31.44Z",
       "upVotes": 973,
-      "downVotes": 458
+      "downVotes": 459
     },
     "85163385731998": {
-      "visits": 3943408,
-      "playing": 7,
+      "visits": 3951522,
+      "playing": 9,
       "created": "2025-02-28T10:07:55.067Z",
-      "upVotes": 8730,
+      "upVotes": 8732,
       "downVotes": 432
     },
     "16722784102": {
-      "visits": 6546812,
+      "visits": 6546858,
       "playing": 0,
       "created": "2024-03-12T13:47:32.64Z",
       "upVotes": 6949,
       "downVotes": 857
     },
     "15445888182": {
-      "visits": 6522714,
+      "visits": 6522746,
       "playing": 0,
       "created": "2023-11-24T12:26:28.4Z",
-      "upVotes": 6397,
+      "upVotes": 6398,
       "downVotes": 1113
     },
     "119583587549416": {
-      "visits": 1685117,
+      "visits": 1686313,
       "playing": 0,
       "created": "2025-11-19T10:08:52.537Z",
       "upVotes": 3799,
       "downVotes": 235
     },
     "17327880884": {
-      "visits": 4747402,
+      "visits": 4747764,
       "playing": 0,
       "created": "2024-04-29T10:21:12.17Z",
-      "upVotes": 1251,
+      "upVotes": 1252,
       "downVotes": 562
     },
     "91986852011820": {
-      "visits": 1391070,
-      "playing": 1,
+      "visits": 1391877,
+      "playing": 0,
       "created": "2025-03-08T14:39:03.673Z",
-      "upVotes": 6966,
+      "upVotes": 6968,
       "downVotes": 294
     },
     "123446017566246": {
-      "visits": 5112788,
-      "playing": 7,
+      "visits": 5119863,
+      "playing": 8,
       "created": "2026-05-28T04:03:40.502Z",
-      "upVotes": 10207,
-      "downVotes": 650
+      "upVotes": 10208,
+      "downVotes": 651
     },
     "82404745457132": {
-      "visits": 543873,
+      "visits": 544148,
       "playing": 0,
       "created": "2026-06-06T21:04:24.909Z",
       "upVotes": 859,
       "downVotes": 122
     },
     "110140945302716": {
-      "visits": 2288671,
+      "visits": 2288684,
       "playing": 0,
       "created": "2025-05-01T13:02:40.77Z",
       "upVotes": 4715,
       "downVotes": 247
     },
     "8851519587": {
-      "visits": 1681118,
+      "visits": 1681119,
       "playing": 0,
       "created": "2022-02-17T18:59:30.46Z",
       "upVotes": 980,
       "downVotes": 310
     },
     "88960932513725": {
-      "visits": 277556,
+      "visits": 277857,
       "playing": 0,
       "created": "2026-06-08T13:00:17.533Z",
-      "upVotes": 677,
+      "upVotes": 678,
       "downVotes": 44
     },
     "95635663201910": {
-      "visits": 1579908,
+      "visits": 1579918,
       "playing": 0,
       "created": "2025-08-12T14:54:31.71Z",
       "upVotes": 6363,
       "downVotes": 220
     },
     "80659322962641": {
-      "visits": 449632,
-      "playing": 1,
+      "visits": 450512,
+      "playing": 0,
       "created": "2026-04-08T09:46:53.273Z",
-      "upVotes": 2464,
+      "upVotes": 2465,
       "downVotes": 138
     },
     "138493013273833": {
-      "visits": 927513,
+      "visits": 927541,
       "playing": 0,
       "created": "2025-09-22T10:50:32.823Z",
       "upVotes": 3087,
       "downVotes": 81
     },
     "18889420065": {
-      "visits": 1416943,
+      "visits": 1416949,
       "playing": 0,
       "created": "2024-08-10T13:32:17.513Z",
       "upVotes": 10550,
-      "downVotes": 377
+      "downVotes": 376
     },
     "86269990981198": {
-      "visits": 314079,
+      "visits": 315322,
       "playing": 0,
       "created": "2026-05-04T08:24:13.668Z",
       "upVotes": 159,
       "downVotes": 69
     },
     "101578669319913": {
-      "visits": 997029,
+      "visits": 997032,
       "playing": 0,
       "created": "2025-06-11T10:12:13.563Z",
       "upVotes": 2060,
       "downVotes": 141
     },
     "103485016129849": {
-      "visits": 821855,
-      "playing": 1,
+      "visits": 822517,
+      "playing": 0,
       "created": "2026-03-23T10:22:34.518Z",
-      "upVotes": 460,
+      "upVotes": 461,
       "downVotes": 93
     },
     "123571290918498": {
-      "visits": 234681,
-      "playing": 0,
+      "visits": 235338,
+      "playing": 1,
       "created": "2026-03-27T10:23:05.836Z",
-      "upVotes": 2337,
+      "upVotes": 2347,
       "downVotes": 72
     },
     "113768144993878": {
-      "visits": 155538,
+      "visits": 155547,
       "playing": 0,
       "created": "2026-06-18T18:58:48.004Z",
       "upVotes": 158,
       "downVotes": 48
     },
     "124172644763532": {
-      "visits": 537425,
+      "visits": 537545,
       "playing": 0,
       "created": "2025-09-01T14:02:31.89Z",
       "upVotes": 8585,
       "downVotes": 222
     },
     "84714424509861": {
-      "visits": 455623,
-      "playing": 3,
+      "visits": 458122,
+      "playing": 1,
       "created": "2026-03-31T09:45:24.278Z",
-      "upVotes": 1693,
+      "upVotes": 1702,
       "downVotes": 160
     },
     "136004659625626": {
-      "visits": 447342,
+      "visits": 447351,
       "playing": 0,
       "created": "2025-09-23T12:17:14.337Z",
       "upVotes": 1156,
       "downVotes": 125
     },
     "121799219960767": {
-      "visits": 201824,
+      "visits": 202161,
       "playing": 0,
       "created": "2026-02-26T19:09:21.547Z",
       "upVotes": 74,
@@ -380,17 +380,17 @@
       "downVotes": 64
     },
     "118065750558002": {
-      "visits": 619038,
+      "visits": 620705,
       "playing": 1,
       "created": "2026-06-27T20:09:58.66Z",
-      "upVotes": 2760,
+      "upVotes": 2763,
       "downVotes": 118
     },
     "125661369726244": {
-      "visits": 306482,
+      "visits": 306569,
       "playing": 0,
       "created": "2025-04-29T09:02:18.473Z",
-      "upVotes": 4927,
+      "upVotes": 4929,
       "downVotes": 200
     },
     "80315788625581": {
@@ -401,32 +401,25 @@
       "downVotes": 40
     },
     "116878418741053": {
-      "visits": 268804,
+      "visits": 268807,
       "playing": 0,
       "created": "2025-09-23T08:16:30.307Z",
       "upVotes": 550,
       "downVotes": 32
     },
     "102015201029580": {
-      "visits": 239837,
+      "visits": 239840,
       "playing": 0,
       "created": "2026-03-17T09:41:00.667Z",
       "upVotes": 447,
       "downVotes": 40
     },
     "18544840205": {
-      "visits": 227564,
+      "visits": 227566,
       "playing": 0,
       "created": "2024-07-18T10:00:31.683Z",
       "upVotes": 2687,
       "downVotes": 103
-    },
-    "103620165045362": {
-      "visits": 612529,
-      "playing": 2,
-      "created": "2026-06-06T11:42:20.726Z",
-      "upVotes": 1463,
-      "downVotes": 70
     },
     "136316557349494": {
       "visits": 91895,
@@ -436,14 +429,14 @@
       "downVotes": 32
     },
     "95413092530244": {
-      "visits": 88079,
+      "visits": 88087,
       "playing": 0,
       "created": "2026-05-09T15:14:24.878Z",
       "upVotes": 54,
       "downVotes": 90
     },
     "83836697526815": {
-      "visits": 142704,
+      "visits": 143300,
       "playing": 0,
       "created": "2024-09-14T17:01:04.403Z",
       "upVotes": 105,
@@ -457,43 +450,43 @@
       "downVotes": 95
     },
     "76764205789199": {
-      "visits": 32876,
+      "visits": 32877,
       "playing": 0,
       "created": "2026-01-17T00:00:58.577Z",
       "upVotes": 63,
       "downVotes": 8
     },
     "94415725482909": {
-      "visits": 14657,
+      "visits": 14690,
       "playing": 0,
       "created": "2026-06-18T06:28:29.897Z",
-      "upVotes": 121,
+      "upVotes": 122,
       "downVotes": 59
     },
     "132841921304197": {
-      "visits": 1209361,
-      "playing": 2,
+      "visits": 1210402,
+      "playing": 3,
       "created": "2026-07-01T19:24:00.724Z",
       "upVotes": 1981,
       "downVotes": 130
     },
     "133511556363377": {
-      "visits": 52386,
-      "playing": 0,
+      "visits": 52442,
+      "playing": 1,
       "created": "2026-07-06T09:13:11.047Z",
-      "upVotes": 69,
+      "upVotes": 70,
       "downVotes": 7
     },
     "113074596291053": {
-      "visits": 9078,
+      "visits": 9081,
       "playing": 0,
       "created": "2026-06-17T04:00:56.207Z",
       "upVotes": 24,
       "downVotes": 16
     },
     "133713332002380": {
-      "visits": 7222,
-      "playing": 1,
+      "visits": 7243,
+      "playing": 0,
       "created": "2026-02-04T21:55:33.37Z",
       "upVotes": 6,
       "downVotes": 11
@@ -506,11 +499,11 @@
       "downVotes": 7
     },
     "83008547122513": {
-      "visits": 27969,
-      "playing": 0,
+      "visits": 28239,
+      "playing": 1,
       "created": "2026-06-13T19:29:50.568Z",
       "upVotes": 57,
-      "downVotes": 49
+      "downVotes": 51
     },
     "86684021693551": {
       "visits": 2806,
@@ -534,21 +527,21 @@
       "downVotes": 0
     },
     "113033806230936": {
-      "visits": 413101,
+      "visits": 413688,
       "playing": 0,
       "created": "2026-05-30T16:45:08.084Z",
       "upVotes": 1225,
-      "downVotes": 241
+      "downVotes": 242
     },
     "121582128546193": {
-      "visits": 9427601,
-      "playing": 9,
+      "visits": 9447717,
+      "playing": 26,
       "created": "2026-05-28T16:51:06.478Z",
-      "upVotes": 26884,
-      "downVotes": 1278
+      "upVotes": 26902,
+      "downVotes": 1279
     },
     "135057009844111": {
-      "visits": 372,
+      "visits": 373,
       "playing": 0,
       "created": "2026-05-21T22:55:40.569Z",
       "upVotes": 6,
@@ -576,14 +569,14 @@
       "downVotes": 0
     },
     "100146733809259": {
-      "visits": 400800,
-      "playing": 2,
+      "visits": 401788,
+      "playing": 0,
       "created": "2026-06-13T20:04:40.984Z",
-      "upVotes": 2481,
-      "downVotes": 262
+      "upVotes": 2487,
+      "downVotes": 266
     },
     "140002477845178": {
-      "visits": 2463,
+      "visits": 2468,
       "playing": 0,
       "created": "2026-06-21T05:02:19.858Z",
       "upVotes": 16,
@@ -597,35 +590,35 @@
       "downVotes": 0
     },
     "70701310349879": {
-      "visits": 490382,
+      "visits": 490539,
       "playing": 0,
       "created": "2026-05-30T13:21:48.006Z",
-      "upVotes": 9745,
+      "upVotes": 9746,
       "downVotes": 545
     },
     "76024316531370": {
-      "visits": 317971,
+      "visits": 318133,
       "playing": 0,
       "created": "2026-07-04T09:09:10.893Z",
       "upVotes": 2165,
       "downVotes": 374
     },
     "79361196029504": {
-      "visits": 12672,
+      "visits": 12673,
       "playing": 0,
       "created": "2026-07-02T12:20:16.648Z",
       "upVotes": 32,
       "downVotes": 5
     },
     "123985569433618": {
-      "visits": 7531,
+      "visits": 7643,
       "playing": 0,
       "created": "2026-07-01T11:23:38.012Z",
       "upVotes": 9,
       "downVotes": 7
     },
     "123346546383827": {
-      "visits": 51143,
+      "visits": 51261,
       "playing": 0,
       "created": "2026-05-19T15:43:22.737Z",
       "upVotes": 50,
@@ -639,25 +632,25 @@
       "downVotes": 0
     },
     "139422634028895": {
-      "visits": 596900,
-      "playing": 6,
+      "visits": 601509,
+      "playing": 14,
       "created": "2026-06-25T12:26:52.193Z",
-      "upVotes": 781,
-      "downVotes": 112
+      "upVotes": 786,
+      "downVotes": 114
     },
     "89610866334756": {
-      "visits": 371690,
-      "playing": 0,
+      "visits": 373647,
+      "playing": 1,
       "created": "2026-07-08T00:24:41.612Z",
       "upVotes": 1460,
       "downVotes": 148
     },
     "138064211947107": {
-      "visits": 21951897,
-      "playing": 67,
+      "visits": 21974215,
+      "playing": 37,
       "created": "2026-03-30T08:18:14.22Z",
-      "upVotes": 241077,
-      "downVotes": 5982
+      "upVotes": 241147,
+      "downVotes": 5984
     },
     "125892864533595": {
       "visits": 26247,
@@ -667,15 +660,15 @@
       "downVotes": 73
     },
     "101426709628287": {
-      "visits": 638386,
+      "visits": 638565,
       "playing": 0,
       "created": "2026-04-12T03:23:39.581Z",
-      "upVotes": 178,
-      "downVotes": 135
+      "upVotes": 179,
+      "downVotes": 136
     },
     "117539983954080": {
-      "visits": 266896,
-      "playing": 0,
+      "visits": 267826,
+      "playing": 1,
       "created": "2026-07-13T22:25:08.795Z",
       "upVotes": 1128,
       "downVotes": 63

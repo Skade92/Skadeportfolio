@@ -44,7 +44,13 @@
         "image": "assets/avatars/items/Christmas Classic Roblox House Retro Jolly.png",
         "price": "200",
         "url": "https://www.roblox.com/catalog/112475345907222/Christmas-Classic-Roblox-House-Retro-Jolly"
-      }
+      },      
+      {
+        "name": "Korblox Deathspeaker",
+        "image": "assets/avatars/items/Korblox Deathspeaker.png",
+        "price": "17000",
+        "url": "https://www.roblox.com/bundles/192/Korblox-Deathspeaker"
+      },
     ]
   },
   {
@@ -94,10 +100,10 @@
         "url": "https://www.roblox.com/bundles/192/Korblox-Deathspeaker"
       },
       {
-        "name": "France French Flag",
-        "image": "assets/avatars/items/France French Flag.png",
-        "price": "200",
-        "url": "https://www.roblox.com/catalog/78971633035034/France-French-Flag"
+        "name": "Headless Horseman",
+        "image": "assets/avatars/items/Headless Horseman.png",
+        "price": "31000",
+        "url": "https://www.roblox.com/bundles/201/Headless-Horseman"
       }
     ]
   },
@@ -152,6 +158,12 @@
         "image": "assets/avatars/items/Korblox Deathspeaker.png",
         "price": "17000",
         "url": "https://www.roblox.com/bundles/192/Korblox-Deathspeaker"
+      },
+      {
+        "name": "France French Flag",
+        "image": "assets/avatars/items/France French Flag.png",
+        "price": "200",
+        "url": "https://www.roblox.com/catalog/78971633035034/France-French-Flag"
       }
     ]
   },

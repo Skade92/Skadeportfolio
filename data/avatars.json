@@ -50,6 +50,12 @@
         "image": "assets/avatars/items/Korblox Deathspeaker.png",
         "price": "17000",
         "url": "https://www.roblox.com/bundles/192/Korblox-Deathspeaker"
+      },
+            {
+        "name": "Headless Horseman",
+        "image": "assets/avatars/items/Headless Horseman.png",
+        "price": "31000",
+        "url": "https://www.roblox.com/bundles/201/Headless-Horseman"
       }
     ]
   },

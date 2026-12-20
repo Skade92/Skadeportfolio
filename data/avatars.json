@@ -1,5 +1,53 @@
 [
   {
+    "name": "Christmas",
+    "image": "assets/avatars/Christmas.png",
+    "items": [
+      {
+        "name": "Blonde Messy Manga Hair",
+        "image": "assets/avatars/items/Blonde Messy Manga Hair.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/7183792482/Blonde-Messy-Manga-Hair"
+      },
+      {
+        "name": "Blonde Messy Hair",
+        "image": "assets/avatars/items/Blonde Messy Hair.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/8022094861/Blonde-Messy-Hair"
+      },
+      {
+        "name": "Blonde Messy Hairstyle",
+        "image": "assets/avatars/items/Blonde Messy Hairstyle.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/7259308183/Blonde-Messy-Hairstyle"
+      },
+      {
+        "name": "Santa Pants",
+        "image": "assets/avatars/items/Santa Pants.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/15544920379/Santa-Pants"
+      },
+      {
+        "name": "Santas Shirt",
+        "image": "assets/avatars/items/Santas Shirt.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/8211924056/Santas-Shirt"
+      },
+      {
+        "name": "Red Valk",
+        "image": "assets/avatars/items/Red Valk.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/132855361272266/Red-Valk"
+      },
+      {
+        "name": "Christmas Classic Roblox House Retro Jolly",
+        "image": "assets/avatars/items/Christmas Classic Roblox House Retro Jolly.png",
+        "price": "N/A",
+        "url": "https://www.roblox.com/catalog/112475345907222/Christmas-Classic-Roblox-House-Retro-Jolly"
+      }
+    ]
+  },
+  {
     "name": "OG Sweat boy",
     "image": "assets/avatars/OG Sweat boy.png",
     "items": [
@@ -44,6 +92,12 @@
         "image": "assets/avatars/items/Korblox Deathspeaker.png",
         "price": "17000",
         "url": "https://www.roblox.com/bundles/192/Korblox-Deathspeaker"
+      },
+      {
+        "name": "France French Flag",
+        "image": "assets/avatars/items/France French Flag.png",
+        "price": "200",
+        "url": "https://www.roblox.com/catalog/78971633035034/France-French-Flag"
       }
     ]
   },
@@ -1067,4 +1121,3 @@
       }
     ]
   }
-]

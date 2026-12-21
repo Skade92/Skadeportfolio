@@ -4,6 +4,14 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>skade92 | Portfolio</title>
+<meta name="description" content="Roblox game tester, Habit Games staff and wiki contributor. Games tested, avatars, builds and more."/>
+<meta name="theme-color" content="#0b0c10"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="skade92 | Roblox Portfolio"/>
+<meta property="og:description" content="Roblox game tester, Habit Games staff and wiki contributor. Games tested, avatars, builds and more."/>
+<meta property="og:image" content="https://skadeportfolio.netlify.app/assets/profile.png"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="assets/profile.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
@@ -1578,9 +1586,21 @@
     section { padding: 4rem 1.2rem; }
     .content-block { padding: 1.5rem; }
   }
+
+  /* ---- EXTRAS: cursor glow, games search, reduced motion ---- */
+  #cursor-glow { position: fixed; left: 0; top: 0; width: 520px; height: 520px; margin: -260px 0 0 -260px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(91,140,255,.13), rgba(167,139,250,.06) 40%, transparent 70%);
+    pointer-events: none; z-index: 0; opacity: 0; transition: opacity .4s; will-change: transform; }
+  #cursor-glow.on { opacity: 1; }
+  @media (hover: none), (prefers-reduced-motion: reduce) { #cursor-glow { display: none; } }
+  .games-search { width: 100%; max-width: 360px; margin: 0 0 1rem; padding: .6rem .9rem; background: var(--card);
+    border: 1px solid var(--border); border-radius: 10px; color: var(--text); font: inherit; font-size: .9rem; }
+  .games-search:focus { outline: none; border-color: var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .reveal { transition: none; } .page.active { animation: none; } }
 </style>
 </head>
 <body>
+<div id="cursor-glow"></div>
 
 <!-- NAV -->
 <nav>
@@ -1864,28 +1884,28 @@
       <h3 class="subheading reveal">Past Works</h3>
       <div class="works-grid reveal">
         <div class="work-card">
-          <div class="work-thumb"><img src="assets/build4.png" alt="Modern House"/></div>
+          <div class="work-thumb"><img loading="lazy" src="assets/build4.png" alt="Modern House"/></div>
           <div class="work-info">
             <div class="work-name">Modern House</div>
             <div class="work-desc">Clean contemporary architecture with flat roofing, glass facades, and a minimalist aesthetic.</div>
           </div>
         </div>
         <div class="work-card">
-          <div class="work-thumb"><img src="assets/build3.png" alt="Car Concessionary"/></div>
+          <div class="work-thumb"><img loading="lazy" src="assets/build3.png" alt="Car Concessionary"/></div>
           <div class="work-info">
             <div class="work-name">Car Concessionary</div>
             <div class="work-desc">Commercial showroom build featuring large glass display windows and a bold modern structure.</div>
           </div>
         </div>
         <div class="work-card">
-          <div class="work-thumb"><img src="assets/build2.png" alt="Classic House"/></div>
+          <div class="work-thumb"><img loading="lazy" src="assets/build2.png" alt="Classic House"/></div>
           <div class="work-info">
             <div class="work-name">Classic House</div>
             <div class="work-desc">Traditional residential design with a warm red roof, covered porch, and timeless charm.</div>
           </div>
         </div>
         <div class="work-card">
-          <div class="work-thumb"><img src="assets/build1.png" alt="Castle"/></div>
+          <div class="work-thumb"><img loading="lazy" src="assets/build1.png" alt="Castle"/></div>
           <div class="work-info">
             <div class="work-name">Castle</div>
             <div class="work-desc">Medieval fortress complete with towered walls, battlements, and a grand wooden drawbridge.</div>
@@ -1939,6 +1959,7 @@
         <button class="sort-btn" data-sort="alpha">Alphabetical (A->Z)</button>
         <button class="sort-btn" data-sort="group">By Group</button>
       </div>
+      <input type="search" id="games-search" class="games-search reveal visible" placeholder="Search games, devs or groups…" aria-label="Search games"/>
       <!--
         This grid is rendered from the `gamesTested` array in the <script> at
         the bottom of the page. To add a game, dev name, or thumbnail image,
@@ -2243,7 +2264,7 @@
       const letter = item.name.trim().charAt(0).toUpperCase();
       const gradient = `linear-gradient(135deg,hsl(${hue},60%,42%),hsl(${(hue+45)%360},55%,32%))`;
       const thumb = item.img
-        ? `<img src="${item.img}" alt="${item.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
+        ? `<img loading="lazy" src="${item.img}" alt="${item.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
         : `<span class="letter">${letter}</span>`;
       const thumbStyle = item.img ? '' : `style="background:${gradient}"`;
       const meta = showDesc && item.desc
@@ -2295,7 +2316,7 @@
   function openAssetModal(item, { showDesc = false, gradient = '', letter = '', linkLabel = 'View on Roblox →', isGame = false } = {}) {
     assetModalThumb.style.background = item.img ? '' : gradient;
     assetModalThumb.innerHTML = item.img
-      ? `<img src="${item.img}" alt="${item.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
+      ? `<img loading="lazy" src="${item.img}" alt="${item.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
       : `<span class="letter">${letter}</span>`;
 
     assetModalName.textContent = item.name;
@@ -2348,6 +2369,21 @@
      file (username, followers, bio, etc.) to update this section, no HTML
      editing needed.
      ===================================================================== */
+  function animateStatNumbers(root) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    root.querySelectorAll('.profile-stat-value').forEach(el => {
+      const label = el.nextElementSibling ? el.nextElementSibling.textContent.trim() : '';
+      const m = el.textContent.trim().match(/^(\d+)(\+?)$/);
+      if (!m || label === 'Joined') return;
+      const end = +m[1], suffix = m[2], original = el.textContent, t0 = performance.now(), dur = 900;
+      (function tick(t) {
+        const p = Math.min((t - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? Math.round(end * eased) + suffix : original;
+        if (p < 1) requestAnimationFrame(tick);
+      })(t0);
+    });
+  }
+
   async function loadProfile() {
     try {
       const p = await (await fetch('data/profile.json')).json();
@@ -2375,6 +2411,8 @@
             <div class="profile-stat-value">${typeof stats[key] === 'number' ? formatNumber(stats[key]) : stats[key]}</div>
             <div class="profile-stat-label">${label}</div>
           </div>`).join('');
+
+      animateStatNumbers(grid);
 
       const communities = p.communities || [];
       const cGrid = document.getElementById('communities-grid');
@@ -2463,7 +2501,7 @@
       const card = document.createElement('div');
       card.className = 'avatar-card reveal visible';
       card.innerHTML = `
-        <div class="avatar-card-thumb">${avatar.image ? `<img src="${avatar.image}" alt="${avatar.name}"/>` : ''}</div>
+        <div class="avatar-card-thumb">${avatar.image ? `<img loading="lazy" src="${avatar.image}" alt="${avatar.name}"/>` : ''}</div>
         <div class="avatar-card-name">${avatar.name}</div>
         <div class="avatar-card-price">${robuxIcon()}${formatNumber(total)}</div>`;
       card.addEventListener('click', () => openAvatarModal(avatar));
@@ -2510,7 +2548,7 @@
   function renderAvatarModalItems(items) {
     avatarModalItems.innerHTML = items.map(it => `
       <a class="avatar-modal-item" href="${it.url || '#'}" target="_blank" rel="noopener">
-        <div class="avatar-modal-item-thumb">${it.image ? `<img src="${it.image}" alt="${it.name}"/>` : ''}</div>
+        <div class="avatar-modal-item-thumb">${it.image ? `<img loading="lazy" src="${it.image}" alt="${it.name}"/>` : ''}</div>
         <div class="avatar-modal-item-name">${it.name}</div>
         <div class="avatar-modal-item-price">${priceDisplay(it.price) ?? '—'}</div>
       </a>`).join('');
@@ -2536,7 +2574,7 @@
   });
 
   function openAvatarModal(avatar) {
-    avatarModalThumb.innerHTML = avatar.image ? `<img src="${avatar.image}" alt="${avatar.name}"/>` : '';
+    avatarModalThumb.innerHTML = avatar.image ? `<img loading="lazy" src="${avatar.image}" alt="${avatar.name}"/>` : '';
     avatarModalName.textContent = avatar.name;
 
     const total = avatarTotal(avatar);
@@ -2601,7 +2639,7 @@
         const letter = game.name.trim().charAt(0).toUpperCase();
         const gradient = `linear-gradient(135deg,hsl(${hue},60%,42%),hsl(${(hue+45)%360},55%,32%))`;
         const thumb = game.image
-          ? `<img src="${game.image}" alt="${game.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
+          ? `<img loading="lazy" src="${game.image}" alt="${game.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
           : `<span class="letter">${letter}</span>`;
         const thumbStyle = game.image ? '' : `style="background:${gradient}"`;
 
@@ -2621,7 +2659,7 @@
   function openFavGameModal(game, gradient, letter) {
     favGameModalThumb.style.background = game.image ? '' : gradient;
     favGameModalThumb.innerHTML = game.image
-      ? `<img src="${game.image}" alt="${game.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
+      ? `<img loading="lazy" src="${game.image}" alt="${game.name}" onerror="this.parentElement.innerHTML='<span class=\\'letter\\'>${letter}</span>'; this.parentElement.style.background='${gradient}';"/>`
       : `<span class="letter">${letter}</span>`;
 
     favGameModalName.textContent = game.name;
@@ -2694,7 +2732,7 @@
     if (!grid) return;
     grid.innerHTML = items.map(it => `
       <a class="avatar-card reveal visible" style="display:block;text-decoration:none;color:inherit;" href="${it.url || '#'}" target="_blank" rel="noopener">
-        <div class="avatar-card-thumb">${it.image ? `<img src="${it.image}" alt="${it.name}"/>` : ''}</div>
+        <div class="avatar-card-thumb">${it.image ? `<img loading="lazy" src="${it.image}" alt="${it.name}"/>` : ''}</div>
         <div class="avatar-card-name">${it.name}</div>
         <div class="avatar-card-price item-price">${priceDisplay(it.price) ?? '—'}</div>
       </a>`).join('');
@@ -2848,7 +2886,7 @@
     wrap.innerHTML = ranked.map(({ game, stats }, i) => `
       <div class="podium-card ${rankClass[i]}" data-pid="${extractPlaceId(game.url)}">
         <div class="podium-rank-badge">${rankLabel[i]}</div>
-        <div class="podium-thumb">${game.img ? `<img src="${game.img}" alt="${game.name}"/>` : ''}</div>
+        <div class="podium-thumb">${game.img ? `<img loading="lazy" src="${game.img}" alt="${game.name}"/>` : ''}</div>
         <div class="podium-info">
           <div class="podium-name">${game.name}</div>
           <div class="podium-metric"><strong>${formatNumber(stats.visits)}</strong> visits</div>
@@ -3038,5 +3076,27 @@
 
   const startPage = (location.hash || '#home').replace('#', '');
   showPage(document.getElementById('page-' + startPage) ? startPage : 'home');
+
+/* ===== EXTRAS: cursor glow + games search ===== */
+(function () {
+  const g = document.getElementById('cursor-glow');
+  if (g && !matchMedia('(hover: none)').matches) {
+    let x = 0, y = 0, raf = 0;
+    addEventListener('mousemove', e => {
+      x = e.clientX; y = e.clientY; g.classList.add('on');
+      if (!raf) raf = requestAnimationFrame(() => { g.style.transform = 'translate(' + x + 'px,' + y + 'px)'; raf = 0; });
+    }, { passive: true });
+    document.addEventListener('mouseleave', () => g.classList.remove('on'));
+  }
+  const input = document.getElementById('games-search'), grid = document.getElementById('games-grid');
+  if (input && grid) {
+    const apply = () => {
+      const q = input.value.trim().toLowerCase();
+      grid.querySelectorAll('.asset-card').forEach(c => { c.style.display = !q || c.textContent.toLowerCase().includes(q) ? '' : 'none'; });
+    };
+    input.addEventListener('input', apply);
+    new MutationObserver(apply).observe(grid, { childList: true });
+  }
+})();
 </script>
 </body></html>
